@@ -1,0 +1,22 @@
+spring:
+  mail:
+    host: smtp.gmail.com
+    port: 587
+    username: sadiqovalim2000@gmail.com
+    password: xcmfshbhebbklwjf
+    protocol: smtp
+    properties:
+      mail:
+        smtp:
+          auth: true
+          starttls:
+            enable: true
+          ssl:
+           trust: smtp.gmail.com
+
+      imap:
+          host: imap.gmail.com
+          port: 993
+          username: sadiqovalim2000@gmail.com
+          password: xcmfshbhebbklwjf
+          ssl: true
